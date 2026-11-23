@@ -820,5 +820,12 @@
         "postLink": "https://api.github.com/repos/ashikul510/6in1JsonFixBuild/contents/smartlinkv2ray.json",
         "getLink": "https://api.github.com/repos/ashikul510/6in1JsonFixBuild/contents/smartlinkv2ray.json",
         "noticeLink": ""
+    },
+    "com.fixbuildcore.vpngen.tornexv2rayvpn": {
+        "isDestroy": false,
+        "configLink": "https://raw.githubusercontent.com/tiyanarefin/6in1JsonFixBuild/refs/heads/main/tornexv2rayvpn.json",
+        "postLink": "https://api.github.com/repos/tiyanarefin/6in1JsonFixBuild/contents/tornexv2rayvpn.json",
+        "getLink": "https://api.github.com/repos/tiyanarefin/6in1JsonFixBuild/contents/tornexv2rayvpn.json",
+        "noticeLink": ""
     }
 }
