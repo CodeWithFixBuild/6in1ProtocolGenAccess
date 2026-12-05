@@ -827,5 +827,12 @@
         "postLink": "https://api.github.com/repos/tiyanarefin/6in1JsonFixBuild/contents/tornexv2rayvpn.json",
         "getLink": "https://api.github.com/repos/tiyanarefin/6in1JsonFixBuild/contents/tornexv2rayvpn.json",
         "noticeLink": ""
+    },
+    "com.fixbuildcore.vpngen.s2netvpn": {
+        "isDestroy": false,
+        "configLink": "https://raw.githubusercontent.com/fulsharifansari-a11y/6in1JsonFixBuild/refs/heads/main/s2netvpn.json",
+        "postLink": "https://api.github.com/repos/fulsharifansari-a11y/6in1JsonFixBuild/contents/s2netvpn.json",
+        "getLink": "https://api.github.com/repos/fulsharifansari-a11y/6in1JsonFixBuild/contents/s2netvpn.json",
+        "noticeLink": ""
     }
 }
