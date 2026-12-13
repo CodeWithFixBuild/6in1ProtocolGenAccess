@@ -834,5 +834,12 @@
         "postLink": "https://api.github.com/repos/fulsharifansari-a11y/6in1JsonFixBuild/contents/s2netvpn.json",
         "getLink": "https://api.github.com/repos/fulsharifansari-a11y/6in1JsonFixBuild/contents/s2netvpn.json",
         "noticeLink": ""
+    },
+    "com.fixbuildcore.vpngen.redunevpn": {
+        "isDestroy": false,
+        "configLink": "https://raw.githubusercontent.com/Cktunnel48/6in1JsonFixBuild/refs/heads/main/redunevpn.json",
+        "postLink": "https://api.github.com/repos/Cktunnel48/6in1JsonFixBuild/contents/redunevpn.json",
+        "getLink": "https://api.github.com/repos/Cktunnel48/6in1JsonFixBuild/contents/redunevpn.json",
+        "noticeLink": ""
     }
 }
