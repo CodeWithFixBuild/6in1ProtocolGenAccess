@@ -841,5 +841,12 @@
         "postLink": "https://api.github.com/repos/Cktunnel48/6in1JsonFixBuild/contents/reddunevpn.json",
         "getLink": "https://api.github.com/repos/Cktunnel48/6in1JsonFixBuild/contents/reddunevpn.json",
         "noticeLink": ""
+    },
+    "com.fixbuildcore.vpngen.ultracorenet": {
+        "isDestroy": false,
+        "configLink": "https://raw.githubusercontent.com/ultracorenet/6in1JsonFixBuild/refs/heads/main/ultracorenet.json",
+        "postLink": "https://api.github.com/repos/ultracorenet/6in1JsonFixBuild/contents/ultracorenet.json",
+        "getLink": "https://api.github.com/repos/ultracorenet/6in1JsonFixBuild/contents/ultracorenet.json",
+        "noticeLink": ""
     }
 }
